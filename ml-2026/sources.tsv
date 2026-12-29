@@ -1,0 +1,180 @@
+Исходный файл	Файл в подборке	Результат сверки	Дополнение из этой редакции
+ml1-2026-fall/homework-practice/homework-practice-02-gd/autos.csv	01-ml1/03-optimization/homework-practice/autos.csv	выбран	
+ml1-2026-fall/homework-practice/homework-practice-02-gd/descents.py	01-ml1/03-optimization/homework-practice/descents.py	выбран	
+ml1-2026-fall/homework-practice/homework-practice-02-gd/homework-practice-02-gd.ipynb	01-ml1/03-optimization/homework-practice/homework-practice-02-gd.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework-practice-02-gd/interfaces.py	01-ml1/03-optimization/homework-practice/interfaces.py	выбран	
+ml1-2026-fall/homework-practice/homework-practice-02-gd/linear_regression.py	01-ml1/03-optimization/homework-practice/linear_regression.py	выбран	
+ml1-2026-fall/homework-practice/homework-practice-03-features/homework-practice-03-advanced.ipynb	01-ml1/04-classification/homework-practice/homework-practice-03-advanced.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework-practice-03-features/homework-practice-03-base.ipynb	01-ml1/04-classification/homework-practice/homework-practice-03-base.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework-practice-04-trees/homework-practice-04-trees.ipynb	01-ml1/08-trees/homework-practice/homework-practice-04-trees.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework-practice-04-trees/hw4code.py	01-ml1/08-trees/homework-practice/hw4code.py	выбран	
+ml1-2026-fall/homework-practice/homework-practice-05-boosting/boosting.py	01-ml1/10-boosting/homework-practice/boosting.py	выбран	
+ml1-2026-fall/homework-practice/homework-practice-05-boosting/homework_practice_05_boosting.ipynb	01-ml1/10-boosting/homework-practice/homework_practice_05_boosting.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework-practice-05-boosting/hw5_dataset.pq	01-ml1/10-boosting/homework-practice/hw5_dataset.pq	выбран	
+ml1-2026-fall/homework-practice/homework_practice_01_pandas.ipynb	01-ml1/01-intro/homework-practice/homework_practice_01_pandas.ipynb	выбран	
+ml1-2026-fall/homework-practice/homework_practice_01_polars.ipynb	01-ml1/01-intro/homework-practice/homework_practice_01_polars.ipynb	выбран	
+ml1-2026-fall/lecture-notes/lecture01-intro.pdf	01-ml1/01-intro/lecture-notes/lecture01-intro.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture01-intro.tex	01-ml1/01-intro/lecture-notes/lecture01-intro.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture02-linregr.pdf	01-ml1/02-regression/lecture-notes/lecture02-linregr.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture02-linregr.tex	01-ml1/02-regression/lecture-notes/lecture02-linregr.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture03-linregr.pdf	01-ml1/03-optimization/lecture-notes/lecture03-linregr.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture03-linregr.tex	01-ml1/03-optimization/lecture-notes/lecture03-linregr.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture04-linclass.pdf	01-ml1/04-classification/lecture-notes/lecture04-linclass.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture04-linclass.tex	01-ml1/04-classification/lecture-notes/lecture04-linclass.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture05-linclass.pdf	01-ml1/05-logreg-svm/lecture-notes/lecture05-linclass.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture05-linclass.tex	01-ml1/05-logreg-svm/lecture-notes/lecture05-linclass.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture06-linclass.pdf	01-ml1/06-multiclass/lecture-notes/lecture06-linclass.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture06-linclass.tex	01-ml1/06-multiclass/lecture-notes/lecture06-linclass.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture07-trees.pdf	01-ml1/08-trees/lecture-notes/lecture07-trees.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture07-trees.tex	01-ml1/08-trees/lecture-notes/lecture07-trees.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture09-ensembles.pdf	01-ml1/10-boosting/lecture-notes/lecture09-ensembles.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture09-ensembles.tex	01-ml1/10-boosting/lecture-notes/lecture09-ensembles.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture10-ensembles.pdf	01-ml1/11-stacking/lecture-notes/lecture10-ensembles.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture10-ensembles.tex	01-ml1/11-stacking/lecture-notes/lecture10-ensembles.tex	выбран	
+ml1-2026-fall/lecture-notes/lecture8-ensembles-bvd.pdf	01-ml1/09-bagging/lecture-notes/lecture8-ensembles-bvd.pdf	выбран	
+ml1-2026-fall/lecture-notes/lecture8-ensembles-bvd.tex	01-ml1/09-bagging/lecture-notes/lecture8-ensembles-bvd.tex	выбран	
+ml1-2026-fall/seminars/sem01-intro.ipynb	01-ml1/01-intro/seminars/sem01-intro.ipynb	выбран	
+ml1-2026-fall/seminars/sem01-pandas.ipynb	01-ml1/01-intro/seminars/sem01-pandas.ipynb	выбран	
+ml1-2026-fall/seminars/sem01-polars.ipynb	01-ml1/01-intro/seminars/sem01-polars.ipynb	выбран	
+ml1-2026-fall/seminars/sem01_data.ipynb	01-ml1/01-intro/seminars/sem01_data.ipynb	выбран	
+ml1-2026-fall/seminars/sem02-charts.ipynb	01-ml1/02-regression/seminars/sem02-charts.ipynb	выбран	
+ml1-2026-fall/seminars/sem02-sklearn-linreg.ipynb	01-ml1/02-regression/seminars/sem02-sklearn-linreg.ipynb	выбран	
+ml1-2026-fall/seminars/sem03-gd.ipynb	01-ml1/03-optimization/seminars/sem03-gd.ipynb	выбран	
+ml1-2026-fall/seminars/sem03-numpy.ipynb	01-ml1/03-optimization/seminars/sem03-numpy.ipynb	выбран	
+ml1-2026-fall/seminars/sem03-vector-diff.pdf	01-ml1/03-optimization/seminars/sem03-vector-diff.pdf	выбран	
+ml1-2026-fall/seminars/sem03-vector-diff.tex	01-ml1/03-optimization/seminars/sem03-vector-diff.tex	выбран	
+ml1-2026-fall/seminars/sem06-titanic-logreg-trees.ipynb	01-ml1/06-multiclass/seminars/sem06-titanic-logreg-trees.ipynb	выбран	
+ml1-2026-fall/seminars/sem07-calibration.ipynb	01-ml1/06-multiclass/seminars/sem07-calibration.ipynb	выбран	
+ml1-2026-fall/seminars/sem07-calibration.pdf	01-ml1/06-multiclass/seminars/sem07-calibration.pdf	выбран	
+ml1-2026-fall/seminars/sem07-calibration.tex	01-ml1/06-multiclass/seminars/sem07-calibration.tex	выбран	
+ml1-2026-fall/seminars/sem09-bvd.pdf	01-ml1/09-bagging/seminars/sem09-bvd.pdf	выбран	
+ml1-2026-fall/seminars/sem10-gbm-part1.pdf	01-ml1/10-boosting/seminars/sem10-gbm-part1.pdf	выбран	
+ml1-2026-fall/seminars/sem10-gbm-part2.pdf	01-ml1/10-boosting/seminars/sem10-gbm-part2.pdf	выбран	
+ml1-2026-spring/homework-practice/homework-practice-01-tabular/homework-practice-01-pandas.ipynb	01-ml1/01-intro/homework-practice/homework_practice_01_pandas.ipynb	другая редакция	01-ml1/01-intro/homework-practice/spring-exercises.md
+ml1-2026-spring/homework-practice/homework-practice-01-tabular/homework-practice-01-polars.ipynb	01-ml1/01-intro/homework-practice/homework_practice_01_polars.ipynb	другая редакция	01-ml1/01-intro/homework-practice/spring-exercises.md
+ml1-2026-spring/homework-practice/homework-practice-02-gd/autos.csv	01-ml1/03-optimization/homework-practice/autos.csv	точная копия	
+ml1-2026-spring/homework-practice/homework-practice-02-gd/descents.py	01-ml1/03-optimization/homework-practice/descents.py	точная копия	
+ml1-2026-spring/homework-practice/homework-practice-02-gd/homework-practice-02-gd.ipynb	01-ml1/03-optimization/homework-practice/homework-practice-02-gd.ipynb	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-02-gd/interfaces.py	01-ml1/03-optimization/homework-practice/interfaces.py	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-02-gd/linear_regression.py	01-ml1/03-optimization/homework-practice/linear_regression.py	точная копия	
+ml1-2026-spring/homework-practice/homework-practice-03-features/homework-practice-03-advanced.ipynb	01-ml1/04-classification/homework-practice/homework-practice-03-advanced.ipynb	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-03-features/homework-practice-03-base.ipynb	01-ml1/04-classification/homework-practice/homework-practice-03-base.ipynb	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-05-trees/homework-practice-05-trees.ipynb	01-ml1/08-trees/homework-practice/homework-practice-04-trees.ipynb	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-05-trees/hw5code.py	01-ml1/08-trees/homework-practice/hw4code.py	точная копия	
+ml1-2026-spring/homework-practice/homework-practice-06-boosting/boosting.py	01-ml1/10-boosting/homework-practice/boosting.py	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-06-boosting/homework_practice_06_boosting.ipynb	01-ml1/10-boosting/homework-practice/homework_practice_05_boosting.ipynb	другая редакция	
+ml1-2026-spring/homework-practice/homework-practice-06-boosting/hw6_dataset.pq	01-ml1/10-boosting/homework-practice/hw5_dataset.pq	точная копия	
+ml1-2026-spring/homework-practice/homework-practice-bonus-XAI.ipynb	01-ml1/11-stacking/homework-practice/homework-practice-bonus-XAI.ipynb	выбран	
+ml1-2026-spring/homework-practice/homework_practice_04_dl.ipynb	01-ml1/07-neural-networks/homework-practice/homework_practice_04_dl.ipynb	выбран	
+ml1-2026-spring/homework-theory/homework-theory-01-linear-models.pdf	01-ml1/02-regression/homework-theory/homework-theory-01-linear-models.pdf	выбран	
+ml1-2026-spring/homework-theory/homework-theory-02-derivatives.pdf	01-ml1/03-optimization/homework-theory/homework-theory-02-derivatives.pdf	выбран	
+ml1-2026-spring/homework-theory/homework-theory-03-linclass.pdf	01-ml1/06-multiclass/homework-theory/homework-theory-03-linclass.pdf	выбран	
+ml1-2026-spring/homework-theory/homework-theory-03-linclass.tex	01-ml1/06-multiclass/homework-theory/homework-theory-03-linclass.tex	выбран	
+ml1-2026-spring/homework-theory/homework-theory-04-cnn.pdf	01-ml1/07-neural-networks/homework-theory/homework-theory-04-cnn.pdf	выбран	
+ml1-2026-spring/homework-theory/homework-theory-04-cnn.tex	01-ml1/07-neural-networks/homework-theory/homework-theory-04-cnn.tex	выбран	
+ml1-2026-spring/lecture-notes/lecture01-intro.pdf	01-ml1/01-intro/lecture-notes/lecture01-intro.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture01-intro.tex	01-ml1/01-intro/lecture-notes/lecture01-intro.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture02-linregr.pdf	01-ml1/02-regression/lecture-notes/lecture02-linregr.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture02-linregr.tex	01-ml1/02-regression/lecture-notes/lecture02-linregr.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture03-linregr.pdf	01-ml1/03-optimization/lecture-notes/lecture03-linregr.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture03-linregr.tex	01-ml1/03-optimization/lecture-notes/lecture03-linregr.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture04-linclass.pdf	01-ml1/04-classification/lecture-notes/lecture04-linclass.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture04-linclass.tex	01-ml1/04-classification/lecture-notes/lecture04-linclass.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture05-linclass.pdf	01-ml1/05-logreg-svm/lecture-notes/lecture05-linclass.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture05-linclass.tex	01-ml1/05-logreg-svm/lecture-notes/lecture05-linclass.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture06-linclass.pdf	01-ml1/06-multiclass/lecture-notes/lecture06-linclass.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture06-linclass.tex	01-ml1/06-multiclass/lecture-notes/lecture06-linclass.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture07-deeplearning.pdf	01-ml1/07-neural-networks/lecture-notes/lecture07-deeplearning.pdf	выбран	
+ml1-2026-spring/lecture-notes/lecture07-deeplearning.tex	01-ml1/07-neural-networks/lecture-notes/lecture07-deeplearning.tex	выбран	
+ml1-2026-spring/lecture-notes/lecture09-trees.pdf	01-ml1/08-trees/lecture-notes/lecture07-trees.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture09-trees.tex	01-ml1/08-trees/lecture-notes/lecture07-trees.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture10-ensembles.pdf	01-ml1/09-bagging/lecture-notes/lecture8-ensembles-bvd.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture10-ensembles.tex	01-ml1/09-bagging/lecture-notes/lecture8-ensembles-bvd.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture11-ensembles.pdf	01-ml1/10-boosting/lecture-notes/lecture09-ensembles.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture11-ensembles.tex	01-ml1/10-boosting/lecture-notes/lecture09-ensembles.tex	точная копия	
+ml1-2026-spring/lecture-notes/lecture12-ensembles.pdf	01-ml1/11-stacking/lecture-notes/lecture10-ensembles.pdf	точная копия	
+ml1-2026-spring/lecture-notes/lecture12-ensembles.tex	01-ml1/11-stacking/lecture-notes/lecture10-ensembles.tex	точная копия	
+ml1-2026-spring/seminars/sem01-data.ipynb	01-ml1/01-intro/seminars/sem01_data.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem01-pandas.ipynb	01-ml1/01-intro/seminars/sem01-pandas.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem01-polars.ipynb	01-ml1/01-intro/seminars/sem01-polars.ipynb	точная копия	
+ml1-2026-spring/seminars/sem02-charts.ipynb	01-ml1/02-regression/seminars/sem02-charts.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem02-sklearn-linreg.ipynb	01-ml1/02-regression/seminars/sem02-sklearn-linreg.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem03-gd.ipynb	01-ml1/03-optimization/seminars/sem03-gd.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem03-numpy.ipynb	01-ml1/03-optimization/seminars/sem03-numpy.ipynb	другая редакция	
+ml1-2026-spring/seminars/sem04-features.ipynb	01-ml1/04-classification/seminars/sem04-features.ipynb	выбран	
+ml1-2026-spring/seminars/sem04-features.pdf	01-ml1/04-classification/seminars/sem04-features.pdf	выбран	
+ml1-2026-spring/seminars/sem04-features.tex	01-ml1/04-classification/seminars/sem04-features.tex	выбран	
+ml1-2026-spring/seminars/sem05-linclass-metrics.pdf	01-ml1/05-logreg-svm/seminars/sem05-linclass-metrics.pdf	выбран	
+ml1-2026-spring/seminars/sem05-linclass-metrics.tex	01-ml1/05-logreg-svm/seminars/sem05-linclass-metrics.tex	выбран	
+ml1-2026-spring/seminars/sem06-calibration.ipynb	01-ml1/06-multiclass/seminars/sem07-calibration.ipynb	точная копия	
+ml1-2026-spring/seminars/sem06-calibration.pdf	01-ml1/06-multiclass/seminars/sem07-calibration.pdf	точная копия	
+ml1-2026-spring/seminars/sem06-calibration.tex	01-ml1/06-multiclass/seminars/sem07-calibration.tex	точная копия	
+ml1-2026-spring/seminars/sem07-torch-mlp.ipynb	01-ml1/07-neural-networks/seminars/sem07-torch-mlp.ipynb	выбран	
+ml1-2026-spring/seminars/sem08-torch-cnn.ipynb	01-ml1/07-neural-networks/seminars/sem08-torch-cnn.ipynb	выбран	
+ml1-2026-spring/seminars/sem09-trees.ipynb	01-ml1/08-trees/seminars/sem09-trees.ipynb	выбран	
+ml1-2026-spring/seminars/sem10-bvd.pdf	01-ml1/09-bagging/seminars/sem09-bvd.pdf	точная копия	
+ml1-2026-spring/seminars/sem10-bvd.tex	01-ml1/09-bagging/seminars/sem10-bvd.tex	выбран	
+ml1-2026-spring/seminars/sem11-gbm-part1.pdf	01-ml1/10-boosting/seminars/sem10-gbm-part1.pdf	точная копия	
+ml1-2026-spring/seminars/sem11-gbm-part2.pdf	01-ml1/10-boosting/seminars/sem10-gbm-part2.pdf	точная копия	
+ml1-2026-spring/seminars/sem12-clustering.ipynb	02-ml2/02-clustering/seminars/sem12-clustering.ipynb	выбран	
+ml1-2026-spring/seminars/sem12-clustering.pdf	02-ml2/02-clustering/seminars/sem12-clustering.pdf	выбран	
+ml1-2026-spring/seminars/sem13-pca-tsne.ipynb	02-ml2/01-pca/seminars/sem01-pca.ipynb	точная копия	
+ml1-2026-spring/seminars/sem13-pca.pdf	02-ml2/01-pca/seminars/sem01-pca.pdf	другая редакция	02-ml2/01-pca/seminars/autoencoders.pdf
+ml2-2026-fall/homework-practice/homework-practice-08-unsupervised.ipynb	02-ml2/02-clustering/homework-practice/homework-practice-08-unsupervised.ipynb	выбран	
+ml2-2026-fall/homework-practice/homework-practice-09-recommendations/homework-practice-09-recommendations.ipynb	02-ml2/04-recommendations/homework-practice/homework-practice-09-recommendations.ipynb	выбран	
+ml2-2026-fall/homework-practice/homework-practice-09-recommendations/music_dataset.csv	02-ml2/04-recommendations/homework-practice/music_dataset.csv	выбран	
+ml2-2026-fall/homework-practice/homework-practice-09-recommendations/tracks_info.csv	02-ml2/04-recommendations/homework-practice/tracks_info.csv	выбран	
+ml2-2026-fall/homework-practice/homework-practice-10-random-features/homework-practice-10-random-features.ipynb	02-ml2/06-kernels/homework-practice/homework-practice-10-random-features.ipynb	выбран	
+ml2-2026-fall/homework-practice/homework-practice-10-random-features/homework_practice_10_kernel_regression.py	02-ml2/06-kernels/homework-practice/homework_practice_10_kernel_regression.py	выбран	
+ml2-2026-fall/homework-practice/homework-practice-10-random-features/homework_practice_10_rff.py	02-ml2/06-kernels/homework-practice/homework_practice_10_rff.py	выбран	
+ml2-2026-fall/homework-practice/homework-practice-11-imbalanced.ipynb	02-ml2/07-anomalies/homework-practice/homework-practice-11-imbalanced.ipynb	выбран	
+ml2-2026-fall/homework-theory/homework-theory-05-ranking-recsys-kernels.pdf	02-ml2/06-kernels/homework-theory/homework-theory-05-ranking-recsys-kernels.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture01-unsupervised.pdf	02-ml2/01-pca/lecture-notes/lecture01-unsupervised.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture02-clusterization.pdf	02-ml2/02-clustering/lecture-notes/lecture02-clusterization.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture03-ranking.pdf	02-ml2/03-ranking-graphs/lecture-notes/lecture03-ranking.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture04-ranking.pdf	02-ml2/03-ranking-graphs/lecture-notes/lecture03-ranking.pdf	точная копия	
+ml2-2026-fall/lecture-notes/lecture05-recommender.pdf	02-ml2/04-recommendations/lecture-notes/lecture05-recommender.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture06-recommender.pdf	02-ml2/04-recommendations/lecture-notes/lecture06-recommender.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture08-kernels.pdf	02-ml2/06-kernels/lecture-notes/lecture09-kernels.pdf	другая редакция	
+ml2-2026-fall/lecture-notes/lecture09-kernels.pdf	02-ml2/06-kernels/lecture-notes/lecture09-kernels.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture10-anomaly.pdf	02-ml2/07-anomalies/lecture-notes/lecture10-anomaly.pdf	выбран	
+ml2-2026-fall/lecture-notes/lecture11-em.pdf	02-ml2/08-em/lecture-notes/lecture11-em.pdf	выбран	
+ml2-2026-fall/seminars/sem01-pca/sem01-pca.ipynb	02-ml2/01-pca/seminars/sem01-pca.ipynb	выбран	
+ml2-2026-fall/seminars/sem01-pca/sem01-pca.pdf	02-ml2/01-pca/seminars/sem01-pca.pdf	выбран	
+ml2-2026-fall/seminars/sem02-clustering/sem02-clustering.ipynb	02-ml2/02-clustering/seminars/sem12-clustering.ipynb	другая редакция	
+ml2-2026-fall/seminars/sem03-graph-clustering/sem03-graph-clustering.pdf	02-ml2/03-ranking-graphs/seminars/sem03-graph-clustering.pdf	выбран	
+ml2-2026-fall/seminars/sem04-graph/sem04-graph.ipynb	02-ml2/03-ranking-graphs/seminars/sem04-graph.ipynb	выбран	
+ml2-2026-fall/seminars/sem04-graph/sem04-graph.pdf	02-ml2/03-ranking-graphs/seminars/sem04-graph.pdf	выбран	
+ml2-2026-fall/seminars/sem05-bayes/sem05-bayes.pdf	02-ml2/04-recommendations/seminars/sem05-bayes.pdf	выбран	
+ml2-2026-fall/seminars/sem06-recommendations/sem06-recommendations.pdf	02-ml2/04-recommendations/seminars/sem06-recommendations.pdf	выбран	
+ml2-2026-fall/seminars/sem06-recommendations/sem06_recommendations.ipynb	02-ml2/04-recommendations/seminars/sem06_recommendations.ipynb	выбран	
+ml2-2026-fall/seminars/sem07-ranking/sem07-ranking.pdf	02-ml2/05-ranking-practice/seminars/sem07-ranking.pdf	выбран	
+ml2-2026-fall/seminars/sem08-kkt/sem08-kkt.pdf	02-ml2/06-kernels/seminars/sem08-kkt.pdf	выбран	
+ml2-2026-fall/seminars/sem09-kernels/sem09-kernels.pdf	02-ml2/06-kernels/seminars/sem09-kernels.pdf	выбран	
+ml2-2026-fall/seminars/sem10-em/sem10-em.ipynb	02-ml2/08-em/seminars/sem10-em.ipynb	выбран	
+ml2-2026-fall/seminars/sem10-em/sem10-em.pdf	02-ml2/08-em/seminars/sem10-em.pdf	выбран	
+ml2-2026-fall/seminars/sem11-automl/automl-seminar.pdf	02-ml2/09-automl/seminars/automl-seminar.pdf	выбран	
+ml2-2026-fall/seminars/sem11-automl/automl_retail_cloud.ipynb	02-ml2/09-automl/seminars/automl_retail_cloud.ipynb	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-08-unsupervised.ipynb	02-ml2/02-clustering/homework-practice/homework-practice-08-unsupervised.ipynb	другая редакция	
+ml2-2026-spring/homeworks-practice/homework-practice-09-imbalanced.ipynb	02-ml2/07-anomalies/homework-practice/homework-practice-11-imbalanced.ipynb	другая редакция	02-ml2/07-anomalies/homework-practice/spring-exercises.md
+ml2-2026-spring/homeworks-practice/homework-practice-10-recommendations/homework-practice-10-recommendations.ipynb	02-ml2/04-recommendations/homework-practice/homework-practice-09-recommendations.ipynb	другая редакция	
+ml2-2026-spring/homeworks-practice/homework-practice-10-recommendations/music_dataset.csv	02-ml2/04-recommendations/homework-practice/music_dataset.csv	точная копия	
+ml2-2026-spring/homeworks-practice/homework-practice-10-recommendations/tracks_info.csv	02-ml2/04-recommendations/homework-practice/tracks_info.csv	точная копия	
+ml2-2026-spring/homeworks-practice/homework-practice-11-random-features/homework-practice-11-random-features.ipynb	02-ml2/06-kernels/homework-practice/homework-practice-10-random-features.ipynb	другая редакция	
+ml2-2026-spring/homeworks-practice/homework-practice-11-random-features/homework_practice_11_kernel_regression.py	02-ml2/06-kernels/homework-practice/homework_practice_10_kernel_regression.py	точная копия	
+ml2-2026-spring/homeworks-practice/homework-practice-11-random-features/homework_practice_11_rff.py	02-ml2/06-kernels/homework-practice/homework_practice_10_rff.py	точная копия	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/L.npy	02-ml2/08-em/homework-practice/L.npy	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/homework-practice-12-em.ipynb	02-ml2/08-em/homework-practice/homework-practice-12-em.ipynb	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/metrics.py	02-ml2/08-em/homework-practice/metrics.py	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/models.py	02-ml2/08-em/homework-practice/models.py	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/preprocessing.py	02-ml2/08-em/homework-practice/preprocessing.py	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-12-em/y.npy	02-ml2/08-em/homework-practice/y.npy	выбран	
+ml2-2026-spring/homeworks-practice/homework-practice-bonus-knn.ipynb	02-ml2/10-bonus-knn/homework-practice/homework-practice-bonus-knn.ipynb	выбран	
+ml2-2026-spring/seminars/sem01-pca.pdf	02-ml2/01-pca/seminars/sem01-pca.pdf	другая редакция	
+ml2-2026-spring/seminars/sem01-pca.tex	02-ml2/01-pca/seminars/sem01-pca.tex	выбран	
+ml2-2026-spring/seminars/sem02-clustering.ipynb	02-ml2/02-clustering/seminars/sem12-clustering.ipynb	другая редакция	
+ml2-2026-spring/seminars/sem03-graph-clustering.pdf	02-ml2/03-ranking-graphs/seminars/sem03-graph-clustering.pdf	другая редакция	
+ml2-2026-spring/seminars/sem03-graph-clustering.tex	02-ml2/03-ranking-graphs/seminars/sem03-graph-clustering.tex	выбран	
+ml2-2026-spring/seminars/sem04-graph.ipynb	02-ml2/03-ranking-graphs/seminars/sem04-graph.ipynb	точная копия	
+ml2-2026-spring/seminars/sem04-graph.pdf	02-ml2/03-ranking-graphs/seminars/sem04-graph.pdf	другая редакция	
+ml2-2026-spring/seminars/sem04-graph.tex	02-ml2/03-ranking-graphs/seminars/sem04-graph.tex	выбран	
